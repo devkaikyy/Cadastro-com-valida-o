@@ -1,0 +1,89 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    
+}
+
+body {
+    background: linear-gradient(90deg, rgb(0, 0, 0), rgb(9, 9, 172));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.containe {
+   padding: 20px;
+   width: 350px;
+   text-align: center;
+}
+.forms-cx {
+    border: 3px solid rgb(255, 255, 255);
+    padding: 37px;
+    border-radius: 8px;
+}
+ img {
+   width: 200px;
+   margin-bottom: 10px;
+}
+
+label {
+    text-align: left;
+    color: white;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    .containe {
+        width: 100%;
+        max-width: 340px;
+    }
+
+
+    img {
+        width: 80px;
+    }
+}
+
+.caixas {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    margin: 5px;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+.btn {
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+.btn:hover {
+    background-color: rgb(18, 18, 18);
+    transition: all 0.4s ease;
+}
+
+span {
+    color: red;
+    font-size: 12px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    height: 15px;
+    text-align: left;
+    width: 100%;
+}
+
+.erro {
+    border: 2px solid red;
+}
