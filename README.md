@@ -17,4 +17,4 @@ Este projeto consiste em um sistema de login desenvolvido com foco em validaçã
 Praticar lógica de programação e manipulação do DOM com JavaScript em um cenário real de autenticação.
 
 ## 🔗 Deploy
-(Adicione o link aqui, ex: GitHub Pages)
+https://devkaikyy.github.io/Cadastro-com-valida-o/
